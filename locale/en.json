@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent model picker",
+    "description": "Choose the model used by subagents for each session from the composer. Options match the host model catalog, including all available models.",
+    "detail": "docs/DETAIL.md"
+  }
+}

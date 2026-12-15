@@ -1,0 +1,7 @@
+- insert:
+    - id: subagent-model-picker
+      name: '@local/subagent-model-picker'
+      config:
+        # 全局兜底默认模型（格式 provider/model）；各会话选择由 composer 下拉写入 models 字典。
+        defaultModel: trae/glm-5.3-flash
+        models: {}
